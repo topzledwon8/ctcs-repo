@@ -5,4 +5,12 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Description: Repo sao luu tu https://ttmal.net/repo/
+Description: Personal Tweak Repository
+MD5Sum:
+ d9dce293202a68dedcfba122d8ac0e92 31342 Packages
+ 4a60cb4669bb41ae9479ba5cda0eeaff 8794 Packages.gz
+ 6e1e39c50230f03a718d837995efde29 8436 Packages.bz2
+SHA256:
+ 37b297250cef9b54b216a699608c211c12269d48d0be99ce2d795a56a5efcff4 31342 Packages
+ fd7dffe909e1fdeea51fb67cf1900e08c2d4474239409b63175473ef871dc515 8794 Packages.gz
+ 4d39df8fed8fff875c8a35b276e243b1a619f65cd19fede5cf09dc4f7a8bf0cd 8436 Packages.bz2
