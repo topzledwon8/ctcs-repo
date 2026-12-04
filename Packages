@@ -173,13 +173,13 @@ Author: hungc
 Section: Tweaks
 Depends: mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.0.1
-Installed-Size: 108
-Filename: debs/com.hungc.ttauto_0.0.1_iphoneos-arm64.deb
-Size: 15544
-MD5sum: 9aad5f749c6e63d914a6772b61e6faa5
-SHA1: c4907da8dd36b9d00dacb2c624db202fd201dbfa
-SHA256: 21a88a4586b3a6d83c08b5c6a66efbdfb739f681c07677b7b08ba7c49701adea
+Version: 0.0.2
+Installed-Size: 124
+Filename: debs/com.hungc.ttauto_0.0.2_iphoneos-arm64.deb
+Size: 19564
+MD5sum: a9ebeeb542c9ac392b4aa790781d9b78
+SHA1: 1a736689cf9871df38aa31e7e05abe7eafd47cde
+SHA256: 465696bcd1ee9e5bfc625a30b477bafbb7906e36f5ede0452aba359b728c1d2b
 
 Package: com.iosapp.kidschanger
 Name: iOS Kids Changer
