@@ -262,6 +262,22 @@ MD5sum: cb25378249690f0c01a2fb94956531be
 SHA1: 07a49e7abb96dfdf6d590712b6ac924678fd849a
 SHA256: 0183dad128d0319bf1ed713c3370978daf3b76c348d8eaeb47d77d812778eb7f
 
+Package: com.hungc.ttauto
+Name: ttauto
+Description: An awesome MobileSubstrate tweak!
+Maintainer: hungc
+Author: hungc
+Section: Tweaks
+Depends: mobilesubstrate | ellekit
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Installed-Size: 124
+Filename: debs/com.hungc.ttauto_0.0.3_iphoneos-arm64.deb
+Size: 21408
+MD5sum: a737d32e289da72fcca5079027a11fa8
+SHA1: b9f4501de88be5562b2c9dbb03860979d5a08a0f
+SHA256: 6d6db067673e7bf1d9b57ad10b1bc71bc255bc677e44725c1639f39172c4c333
+
 Package: com.iosapp.kidschanger
 Name: iOS Kids Changer
 Description: iOS app changer control with KidsAutov4
